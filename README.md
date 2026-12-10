@@ -1,6 +1,6 @@
 # Ex No: 03 - Design & Implementation of 2:1 MUX using Synopsys EDA Tools
 
-**Name:** Sivacharan S  |  **Register No.:** 212225060267  |  **Course:** VLSI Design
+**Name:** Sivacharan S  |  **Register No.:** 212225060267  |  **Course:** 19EC410 - VLSI Design
 
 ## Aim
 To design and simulate a 2:1 multiplexer (MUX) using Synopsys EDA tools, ensuring accurate logic operation through waveform analysis and verification.
