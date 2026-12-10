@@ -97,6 +97,11 @@ Digital waveform (1 ns per character, ▔ = logic 1, ▁ = logic 0)
     Y ▁▁▁▁▁▁▁▁▁▁▔▔▔▔▔▔▔▔▔▔▁▁▁▁▁▁▁▁▁▁▔▔▔▔▔▔▔▔▔▔▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔
 ```
 
+### Simulated waveform
+![Simulated waveform](images/waveform.png)
+
+*Generated from the simulation data in this repository (`simulation_output.txt`, ngspice).*
+
 ## Results
 1. The 2:1 MUX was designed with CMOS transmission gates in Synopsys EDA tools.
 2. The output follows A when S = 0 and B when S = 1 for all 8 combinations (8/8 PASS), with full-swing 0 V / 1.8 V levels.
